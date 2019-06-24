@@ -24,3 +24,14 @@ Texera is an open-source system that allows users to formulate a data-analysis j
 3. In the core folder, execute `cd new-gui/` to navigate to the `core/new-gui` directory and execute `npm install` to install all the packages for the frontend. Then execute `npm run build` to build the frontend. This could take some time, roughly about 5 minutes.
 4. Execute `cd ..` to navigate back to the `core` directory and execute `java -jar web/target/web-0.1.0.jar server web/sample-config.yml` to start the Texera Web server.
 5. Open a browser and access `http://localhost:8080`.
+
+## 4. Use Texera:
+Please follow the following video on how to use the system: 
+[https://www.youtube.com/watch?v=LTyCfVSVRjs&feature=youtu.be](https://www.youtube.com/watch?v=LTyCfVSVRjs&feature=youtu.be)
+
+### The following are the detailed instructions.
+1. Click the “_Source_” tab on the left. Drag the “_Source:Scan_” operator to create a source for the workflow. On the right will be the properties that need to be filled for the selected operator. We can choose “_twitter_sample_” as the table name.
+
+
+
+The operator is red currently because it’s incomplete. As we finish its property and connect it with another operator, the red warning will be gone.
