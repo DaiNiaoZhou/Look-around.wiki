@@ -35,3 +35,6 @@ Please follow the following video on how to use the system:
 
 
 The operator is red currently because it’s incomplete. As we finish its property and connect it with another operator, the red warning will be gone.
+
+2. Drag other operators to filter the data coming from the source operator. Click the “_Search_” tab, then drag the “_Keyword Search_” operator. Connect the link from “_Source: Scan_” to “_Keyword Search_”. Put “_trump_” in the _query_ field, select “_text_” in the _attribute list_, select “_scan_” in _matching type_, and type in “trump result” in _span list name_. You can either leave the _lucene analyzer_ field empty, or type in “_standard_”.
+There are many other operators that the user can use to filter out / analyze the data. Some popular ones are “_Projection_” operator to filter out the columns or “_Sentiment Analysis_” to compute the sentiment of the data.
